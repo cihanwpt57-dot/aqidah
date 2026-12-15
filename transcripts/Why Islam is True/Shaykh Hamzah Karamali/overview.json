@@ -1,0 +1,35 @@
+{
+  "title": "Why Islam is True",
+  "title_ar": "",
+  "teacher": "Shaykh Hamzah Karamali",
+  "playlist": "https://youtube.com/playlist?list=PL4mTEQpP9b5FW5-X64voMH1v-cGOUoloK",
+  "language": "auto",
+  "description": "English course (YouTube channel SeekersGuidance) by Shaykh Hamza Karamali: rational arguments for God's existence and attributes (necessary being, the kalam cosmological argument, infinity, God and science, God's volition and unrestricted agency). 12 lessons, about 5.4 h.",
+  "origin": {
+    "type": "youtube",
+    "folder": "'Aqidah/Why Islam is True/Shaykh Hamzah Karamali"
+  },
+  "notes": [
+    "The playlist lists the lessons newest first; the lesson number here is the teacher's own number in the video title (01-12), not the playlist position. The playlist's fifth entry, a 3-minute appeal by Shaykh Faraz Rabbani (Supporting Scholars and Students in Need), is not a lesson and was left out.",
+    "Whisper large-v3, without VAD and without hotwords, language auto (English with Arabic terms). Unreviewed machine output.",
+    "File names and topics set by hand from the YouTube titles (2026-12-11)."
+  ],
+  "topics": {
+    "1": "What is Islam?",
+    "2": "God exists",
+    "3": "What is a 'necessary being'?",
+    "4": "Response to a materialist objection",
+    "5": "God and science",
+    "6": "The universe began to exist",
+    "7": "The kalam cosmological argument",
+    "8": "Infinity is an imaginary concept",
+    "9": "God did not begin to exist",
+    "10": "God is a volitional agent",
+    "11": "Science reveals God's unrestricted agency",
+    "12": "Who designed the designer?"
+  },
+  "youtube_ids": {
+    "1": "MHplOfvPS38", "2": "y-SkD4ZuN9M", "3": "500g9zUmKPY", "4": "MGlxOzm23FI", "5": "iPIRqZ4f4qY", "6": "HJB-a8Chna0",
+    "7": "9j3vh_wjJGs", "8": "YB1F1lITT8k", "9": "C75Gxi71_NE", "10": "H4h64ScfuGA", "11": "-J5xSX83PW8", "12": "ulICAuiOBIs"
+  }
+}
